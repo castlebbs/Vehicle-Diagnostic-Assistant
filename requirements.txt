@@ -1,0 +1,6 @@
+langchain
+langchain[anthropic]
+langchain_nebius
+langchain-mcp-adapters
+gradio
+youtube-search
